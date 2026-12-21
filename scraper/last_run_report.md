@@ -1,6 +1,6 @@
 # Directory check — run report
 
-Run at: 2026-12-14T22:01:11Z
+Run at: 2026-12-21T12:37:40Z
 
 - Checked: 53
 - Link OK: 28
@@ -45,7 +45,7 @@ of these yourself before assuming anything is wrong.
 - **NTSA – National Transport & Safety Authority** — SSLError: HTTPSConnectionPool(host='www.ntsa.go.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))) — https://www.ntsa.go.ke
 - **Ramco Group Kenya** — ConnectionError: HTTPSConnectionPool(host='www.ramco.co.ke', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.ramco.co.ke', port=443): Failed to resolve 'www.ramco.co.ke' ([Errno -2] Name or service not known)")) — https://www.ramco.co.ke
 - **Sendy Ltd** — ConnectionError: HTTPSConnectionPool(host='www.sendyit.com', port=443): Max retries exceeded with url: /careers (Caused by NameResolutionError("HTTPSConnection(host='www.sendyit.com', port=443): Failed to resolve 'www.sendyit.com' ([Errno -5] No address associated with hostname)")) — https://www.sendyit.com/careers
-- **Strathmore University – @iLabAfrica** — ConnectTimeout: HTTPSConnectionPool(host='www.ilabafrica.ac.ke', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ilabafrica.ac.ke', port=443) at 0x742f49891430>, 'Connection to www.ilabafrica.ac.ke timed out. (connect timeout=15)')) — https://www.ilabafrica.ac.ke
+- **Strathmore University – @iLabAfrica** — ConnectTimeout: HTTPSConnectionPool(host='www.ilabafrica.ac.ke', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ilabafrica.ac.ke', port=443) at 0x7f4a9871b590>, 'Connection to www.ilabafrica.ac.ke timed out. (connect timeout=15)')) — https://www.ilabafrica.ac.ke
 - **University of Nairobi – ICT Centre** — SSLError: HTTPSConnectionPool(host='ict.uonbi.ac.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))) — https://ict.uonbi.ac.ke
 
 ## Loaded fine, but no internship/attachment keyword found
